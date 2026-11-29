@@ -1,27 +1,25 @@
-# hello.py — Tiny Python Script
+# Tiny Python Script - Hello
 
-A tiny Python script that prints `hello` to standard output.
+A minimal Python script that prints `hello` to standard output.
+
+## Files
+
+- `hello.py` — the script. Run with `python hello.py` or `python3 hello.py`.
+- `index.html` — a small landing page showcasing the script.
+- `css/style.css` — page styles.
+- `js/script.js` — footer year helper.
 
 ## Usage
 
 ```bash
-# macOS / Linux
-python3 hello.py
+python hello.py
+# hello
+```
 
-# or directly (after chmod +x)
+Or directly on Unix-like systems:
+
+```bash
+chmod +x hello.py
 ./hello.py
-
-# Windows
-py hello.py
+# hello
 ```
-
-## Output
-
-```
-hello
-```
-
-## Requirements
-
-- Python 3.x interpreter installed on the system
-- No external dependencies
