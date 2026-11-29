@@ -3,8 +3,8 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="A tiny Python script that prints Hello, World! — one file, one function, one line of output.">
-  <title>Hello, World! — Tiny Python Script</title>
+  <meta name="description" content="A tiny Python script that prints hello — one file, one line, zero dependencies.">
+  <title>hello.py — Tiny Python Script</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;600&family=Space+Grotesk:wght@400;500;700&display=swap" rel="stylesheet">
@@ -14,7 +14,7 @@
   <header class="site-header">
     <div class="brand">
       <span class="brand-mark" aria-hidden="true">🐍</span>
-      <span class="brand-name">hello_world.py</span>
+      <span class="brand-name">hello.py</span>
     </div>
     <nav class="nav" aria-label="Primary">
       <a href="#script">Script</a>
@@ -26,8 +26,8 @@
   <main>
     <section class="hero">
       <p class="eyebrow">A tiny Python script</p>
-      <h1>Hello, <span class="accent">World!</span></h1>
-      <p class="lede">One file. One function. One line of output. The smallest possible program that greets the world — written in Python 3 with zero dependencies.</p>
+      <h1>hello<span class="accent">.</span></h1>
+      <p class="lede">One file. One line. Zero dependencies. The smallest possible program that greets the world — written in Python 3 and runnable anywhere.</p>
       <div class="hero-actions">
         <a class="btn btn-primary" href="#run">Run the script</a>
         <a class="btn btn-ghost" href="#script">View source</a>
@@ -36,14 +36,9 @@
 
     <section id="script" class="panel">
       <h2>The Script</h2>
-      <p class="panel-note">A <code>main()</code> function guarded by the <code>__name__</code> check keeps the code clean and import-safe.</p>
+      <p class="panel-note">A shebang line plus a single <code>print()</code> call — nothing else. No imports, no functions, no classes.</p>
       <pre class="code-block"><code>#!/usr/bin/env python3
-
-def main():
-    print("Hello, World!")
-
-if __name__ == "__main__":
-    main()</code></pre>
+print('hello')</code></pre>
     </section>
 
     <section id="output" class="panel">
@@ -53,18 +48,20 @@ if __name__ == "__main__":
           <span class="dot dot-red"></span>
           <span class="dot dot-yellow"></span>
           <span class="dot dot-green"></span>
-          <span class="terminal-title">$ python3 solutions/hello_world.py</span>
+          <span class="terminal-title">$ python3 hello.py</span>
         </div>
-        <pre class="terminal-body"><code>Hello, World!</code></pre>
+        <pre class="terminal-body"><code>hello</code></pre>
       </div>
     </section>
 
     <section id="run" class="panel">
       <h2>Run It Yourself</h2>
       <p class="panel-note">Copy the script to your machine and run it from the command line:</p>
-      <pre class="code-block"><code>python3 solutions/hello_world.py
+      <pre class="code-block"><code>python3 hello.py
+# or directly (after chmod +x):
+./hello.py
 # or on Windows:
-py solutions/hello_world.py</code></pre>
+py hello.py</code></pre>
     </section>
   </main>
 
