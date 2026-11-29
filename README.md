@@ -1,21 +1,24 @@
-# Hello World Python Script
+# hello.py — Tiny Python Script
 
-A tiny Python script that prints `Hello, World!` to standard output.
+A tiny Python script that prints `hello` to standard output.
 
 ## Usage
 
 ```bash
 # macOS / Linux
-python3 solutions/hello_world.py
+python3 hello.py
+
+# or directly (after chmod +x)
+./hello.py
 
 # Windows
-py solutions/hello_world.py
+py hello.py
 ```
 
 ## Output
 
 ```
-Hello, World!
+hello
 ```
 
 ## Requirements
