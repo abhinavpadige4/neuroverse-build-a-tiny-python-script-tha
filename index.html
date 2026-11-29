@@ -3,72 +3,56 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="A tiny Python script that prints hello — one file, one line, zero dependencies.">
-  <title>hello.py — Tiny Python Script</title>
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;600&family=Space+Grotesk:wght@400;500;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="css/style.css">
+  <title>Tiny Python Script - Hello</title>
+  <link rel="stylesheet" href="/css/style.css">
 </head>
 <body>
   <header class="site-header">
     <div class="brand">
-      <span class="brand-mark" aria-hidden="true">🐍</span>
-      <span class="brand-name">hello.py</span>
+      <span class="brand-mark">hello.py</span>
     </div>
-    <nav class="nav" aria-label="Primary">
-      <a href="#script">Script</a>
-      <a href="#output">Output</a>
-      <a href="#run">Run It</a>
+    <nav class="nav">
+      <a href="#about">About</a>
     </nav>
   </header>
 
   <main>
     <section class="hero">
-      <p class="eyebrow">A tiny Python script</p>
-      <h1>hello<span class="accent">.</span></h1>
-      <p class="lede">One file. One line. Zero dependencies. The smallest possible program that greets the world — written in Python 3 and runnable anywhere.</p>
+      <div class="eyebrow">Python Script Demo</div>
+      <h1>Prints <span class="accent">hello</span></h1>
+      <p class="lede">A minimal Python script that outputs <code>hello</code> to standard output.</p>
       <div class="hero-actions">
-        <a class="btn btn-primary" href="#run">Run the script</a>
-        <a class="btn btn-ghost" href="#script">View source</a>
+        <a href="#" class="btn btn-primary">Run on Replit</a>
+        <a href="#" class="btn btn-ghost">View Source</a>
       </div>
     </section>
 
-    <section id="script" class="panel">
-      <h2>The Script</h2>
-      <p class="panel-note">A shebang line plus a single <code>print()</code> call — nothing else. No imports, no functions, no classes.</p>
-      <pre class="code-block"><code>#!/usr/bin/env python3
-print('hello')</code></pre>
-    </section>
-
-    <section id="output" class="panel">
-      <h2>The Output</h2>
+    <section class="panel" id="about">
+      <h2>About</h2>
+      <p class="panel-note">This page demonstrates a tiny Python script that prints <code>hello</code>. The script is <code>hello.py</code> and contains:</p>
+      <div class="code-block">
+        #!/usr/bin/env python3
+        print('hello')
+      </div>
+      <p>Run it with:</p>
       <div class="terminal">
         <div class="terminal-bar">
-          <span class="dot dot-red"></span>
-          <span class="dot dot-yellow"></span>
           <span class="dot dot-green"></span>
-          <span class="terminal-title">$ python3 hello.py</span>
+          <span class="dot dot-yellow"></span>
+          <span class="dot dot-red"></span>
+          <span class="terminal-title">terminal</span>
         </div>
-        <pre class="terminal-body"><code>hello</code></pre>
+        <div class="terminal-body">
+          $ python hello.py
+        </div>
       </div>
-    </section>
-
-    <section id="run" class="panel">
-      <h2>Run It Yourself</h2>
-      <p class="panel-note">Copy the script to your machine and run it from the command line:</p>
-      <pre class="code-block"><code>python3 hello.py
-# or directly (after chmod +x):
-./hello.py
-# or on Windows:
-py hello.py</code></pre>
     </section>
   </main>
 
   <footer class="site-footer">
-    <p>Built with Python 3 · No external dependencies · <span id="year"></span></p>
+    <p>&copy; <span id="year"></span> abhinavpadige4. All rights reserved.</p>
   </footer>
 
-  <script src="js/script.js"></script>
+  <script src="/js/script.js"></script>
 </body>
 </html>
