@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="A tiny Python script that prints Hello, World! — one file, one function, one line of output.">
+  <title>Hello, World! — Tiny Python Script</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;600&family=Space+Grotesk:wght@400;500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="brand">
+      <span class="brand-mark" aria-hidden="true">🐍</span>
+      <span class="brand-name">hello_world.py</span>
+    </div>
+    <nav class="nav" aria-label="Primary">
+      <a href="#script">Script</a>
+      <a href="#output">Output</a>
+      <a href="#run">Run It</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero">
+      <p class="eyebrow">A tiny Python script</p>
+      <h1>Hello, <span class="accent">World!</span></h1>
+      <p class="lede">One file. One function. One line of output. The smallest possible program that greets the world — written in Python 3 with zero dependencies.</p>
+      <div class="hero-actions">
+        <a class="btn btn-primary" href="#run">Run the script</a>
+        <a class="btn btn-ghost" href="#script">View source</a>
+      </div>
+    </section>
+
+    <section id="script" class="panel">
+      <h2>The Script</h2>
+      <p class="panel-note">A <code>main()</code> function guarded by the <code>__name__</code> check keeps the code clean and import-safe.</p>
+      <pre class="code-block"><code>#!/usr/bin/env python3
+
+def main():
+    print("Hello, World!")
+
+if __name__ == "__main__":
+    main()</code></pre>
+    </section>
+
+    <section id="output" class="panel">
+      <h2>The Output</h2>
+      <div class="terminal">
+        <div class="terminal-bar">
+          <span class="dot dot-red"></span>
+          <span class="dot dot-yellow"></span>
+          <span class="dot dot-green"></span>
+          <span class="terminal-title">$ python3 solutions/hello_world.py</span>
+        </div>
+        <pre class="terminal-body"><code>Hello, World!</code></pre>
+      </div>
+    </section>
+
+    <section id="run" class="panel">
+      <h2>Run It Yourself</h2>
+      <p class="panel-note">Copy the script to your machine and run it from the command line:</p>
+      <pre class="code-block"><code>python3 solutions/hello_world.py
+# or on Windows:
+py solutions/hello_world.py</code></pre>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>Built with Python 3 · No external dependencies · <span id="year"></span></p>
+  </footer>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
