@@ -1,4 +1,10 @@
-#!/usr/bin/env python3
 """A tiny Python script that prints 'hello' to standard output."""
 
-print('hello')
+
+def main() -> None:
+    """Print 'hello' to stdout."""
+    print("hello")
+
+
+if __name__ == "__main__":
+    main()
