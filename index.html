@@ -1,58 +1,93 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Tiny Python Script - Hello</title>
-  <link rel="stylesheet" href="/css/style.css">
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Hello — Tiny Python Script</title>
+  <meta name="description" content="A tiny Python script that prints hello to standard output. Minimal, runnable, and dependency-free." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
 </head>
 <body>
   <header class="site-header">
     <div class="brand">
-      <span class="brand-mark">hello.py</span>
+      <span class="brand-mark">🐍</span>
+      <span>hello.py</span>
     </div>
     <nav class="nav">
-      <a href="#about">About</a>
+      <a href="#overview">Overview</a>
+      <a href="#usage">Usage</a>
+      <a href="#output">Output</a>
     </nav>
   </header>
 
   <main>
     <section class="hero">
-      <div class="eyebrow">Python Script Demo</div>
-      <h1>Prints <span class="accent">hello</span></h1>
-      <p class="lede">A minimal Python script that outputs <code>hello</code> to standard output.</p>
+      <span class="eyebrow">Tiny Python Script</span>
+      <h1>Print <span class="accent">hello</span> to stdout</h1>
+      <p class="lede">
+        A minimal, dependency-free Python script that does exactly one thing:
+        writes the string <code>hello</code> to standard output. No imports,
+        no classes, no functions — just a single print statement.
+      </p>
       <div class="hero-actions">
-        <a href="#" class="btn btn-primary">Run on Replit</a>
-        <a href="#" class="btn btn-ghost">View Source</a>
+        <a class="btn btn-primary" href="#usage">View Usage</a>
+        <a class="btn btn-ghost" href="#output">See Output</a>
       </div>
     </section>
 
-    <section class="panel" id="about">
-      <h2>About</h2>
-      <p class="panel-note">This page demonstrates a tiny Python script that prints <code>hello</code>. The script is <code>hello.py</code> and contains:</p>
+    <section id="overview" class="panel">
+      <h2>Overview</h2>
+      <p class="panel-note">
+        The script lives at the repository root as <code>hello.py</code>. It is
+        runnable with <code>python hello.py</code> or <code>python3 hello.py</code>,
+        and includes a shebang line so it can also be executed directly as
+        <code>./hello.py</code> on POSIX systems.
+      </p>
       <div class="code-block">
-        #!/usr/bin/env python3
-        print('hello')
+        <pre><span style="color:#64748b">#!/usr/bin/env python3</span>
+<span style="color:#a78bfa">print</span>(<span style="color:#34d399">'hello'</span>)</pre>
       </div>
-      <p>Run it with:</p>
+    </section>
+
+    <section id="usage" class="panel">
+      <h2>Usage</h2>
+      <p class="panel-note">
+        Run the script from the terminal. Any of the following commands will
+        produce the same output.
+      </p>
       <div class="terminal">
         <div class="terminal-bar">
-          <span class="dot dot-green"></span>
-          <span class="dot dot-yellow"></span>
           <span class="dot dot-red"></span>
+          <span class="dot dot-yellow"></span>
+          <span class="dot dot-green"></span>
           <span class="terminal-title">terminal</span>
         </div>
         <div class="terminal-body">
-          $ python hello.py
+          <div>$ python3 hello.py</div>
+          <div>hello</div>
+          <div style="margin-top:0.8rem">$ ./hello.py</div>
+          <div>hello</div>
         </div>
+      </div>
+    </section>
+
+    <section id="output" class="panel">
+      <h2>Output</h2>
+      <p class="panel-note">
+        The script prints exactly <code>hello</code> followed by a newline to
+        standard output. There is no trailing whitespace and no extra text.
+      </p>
+      <div class="code-block">
+        <pre><span style="color:#34d399">hello</span></pre>
       </div>
     </section>
   </main>
 
   <footer class="site-footer">
-    <p>&copy; <span id="year"></span> abhinavpadige4. All rights reserved.</p>
+    <p>Built with a single <code>print()</code> call. No dependencies required.</p>
   </footer>
-
-  <script src="/js/script.js"></script>
 </body>
 </html>
