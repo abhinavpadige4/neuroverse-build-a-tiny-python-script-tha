@@ -45,7 +45,6 @@ a:hover {
   text-decoration: underline;
 }
 
-/* Header */
 .site-header {
   display: flex;
   align-items: center;
@@ -89,14 +88,12 @@ a:hover {
   text-decoration: none;
 }
 
-/* Main */
 main {
   max-width: 900px;
   margin: 0 auto;
   padding: 3rem 1.5rem 4rem;
 }
 
-/* Hero */
 .hero {
   text-align: center;
   padding: 2.5rem 0 3rem;
@@ -178,7 +175,6 @@ main {
   text-decoration: none;
 }
 
-/* Panels */
 .panel {
   background: var(--panel);
   border: 1px solid var(--panel-border);
@@ -221,7 +217,6 @@ code {
   color: #cbd5e1;
 }
 
-/* Terminal */
 .terminal {
   background: var(--code-bg);
   border: 1px solid var(--panel-border);
@@ -265,7 +260,6 @@ code {
   color: var(--accent-3);
 }
 
-/* Footer */
 .site-footer {
   text-align: center;
   padding: 2rem;
@@ -274,7 +268,6 @@ code {
   font-size: 0.85rem;
 }
 
-/* Responsive */
 @media (max-width: 640px) {
   .site-header {
     flex-direction: column;
@@ -299,7 +292,6 @@ code {
   }
 }
 
-/* Focus states */
 a:focus-visible,
 .btn:focus-visible {
   outline: 2px solid var(--accent);
